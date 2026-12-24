@@ -1,4 +1,4 @@
-# Social List Exporters
+# Meta Relationships Exporter
 
 Two scripts you paste into your own browser console to save who you follow, who follows you, and who your Facebook friends are, as JSON with each person's username and display name side by side.
 
